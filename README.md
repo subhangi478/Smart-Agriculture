@@ -38,3 +38,11 @@ An IoT and Machine Learning based smart agriculture system that monitors environ
 - The full model achieved the highest prediction accuracy.
 - The sensor-only model demonstrated the feasibility of a fully automated IoT solution.
 - A hybrid approach combining sensor data and agricultural information provides the best performance.
+
+## Team Members
+- @ITS-DISHA23: Hardware & Sensor Integration Lead
+- @RajibNP: Data Collection & Storage Lead
+- @Sunayana-05: Data Analysis & Research Lead
+- @subhangi367: Machine Learning Lead
+- Ashish: Dashboard & Frontend Lead
+- Tadvab: Integration, Documentation & Presentation Lead
